@@ -1,14 +1,14 @@
 # Nextmate DApp
 
-A Web3 prediction market application frontend built with Next.js, featuring multi-chain wallet support and Telegram login integration.
+Decentralized AI-Driven Prediction Market:
+Empowering Cryptocurrency with New Use Cases and Utility
 
 ## Features
 
 - Multi-chain Wallet Support
-  - Tron
-  - Base
-  - Solana
-  - Sui
+
+  [How we integrated with Zircuit](./Readme/Zircuit.md)
+
 - Telegram Integration
 - Prediction Markets
 - Asset Management
