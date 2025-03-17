@@ -9,6 +9,8 @@ Empowering Cryptocurrency with New Use Cases and Utility
 
   [How we integrated with Base smart wallet](./BaseSmartWallet/README.md)
 
+  [How we integrated with Sonic](./Sonic/README.md)
+
   [How we integrated with Zetachain](./Zetachain/README.md)
 
   
