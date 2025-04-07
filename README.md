@@ -7,6 +7,8 @@ Empowering Cryptocurrency with New Use Cases and Utility
 
 - Multi-chain Wallet Support
 
+  [How we integrated with EDU](./EDU/README.md)
+
   [How we integrated with Sonic](./Sonic/README.md)
 
   
